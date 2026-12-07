@@ -157,7 +157,7 @@
       <div class="footer-info">
         <h3>{{ site.Title }}</h3>
         <p>{{ site.Params.description }}</p>
-        <p class="footer-address">📍 {{ site.Params.address }}</p>
+        <p class="footer-address">{{ site.Params.address }}</p>
       </div>
 
       <div class="footer-nav">
@@ -188,7 +188,7 @@
           </a>
         </div>
 
-        <p><a href="{{ if eq site.Language.Lang "en" }}/en/privacy/{{ else }}/privacy/{{ end }}">{{ if eq site.Language.Lang "en" }}Privacy Policy (Zero Cookies){{ else }}Informativa Privacy (Zero Cookie){{ end }}</a></p>
+        <p><a href="{{ if eq site.Language.Lang "en" }}/en/privacy/{{ else }}/privacy/{{ end }}">{{ if eq site.Language.Lang "en" }}Privacy Policy{{ else }}Informativa Privacy{{ end }}</a></p>
       </div>
     </div>
 

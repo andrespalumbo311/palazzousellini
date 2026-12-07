@@ -15,8 +15,8 @@ The data controller is the ownership of Palazzo Usellini:
 
 ---
 
-### 2. Zero-Cookie Architecture (Privacy by Design)
-This website is built with a static site architecture strictly focused on visitor confidentiality:
+### 2. Cookies and Tracking
+This website is designed to protect visitor confidentiality:
 - **Zero Profiling or Marketing Cookies**: This website does **not** employ any cookies to monitor user behavior or build commercial profiles.
 - **Zero Third-Party Trackers**: No invasive tracking pixels or marketing beacons (e.g. Meta Pixel, TikTok tracking, ad networks) are embedded.
 - **Self-Hosted Assets**: All typography, scripts, and stylesheets are hosted locally on the server, preventing unnecessary transmission of visitors' IP addresses to external third parties.

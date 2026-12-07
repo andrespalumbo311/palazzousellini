@@ -207,14 +207,14 @@ function initEventCalendar() {
       if (upcomingVisible > 0 && pastVisible > 0) {
         divider.style.display = 'flex';
         if (dividerLabel) {
-          dividerLabel.textContent = isEnglish ? '✦ Past Events of the Season ✦' : '✦ Appuntamenti Conclusi della Stagione ✦';
+          dividerLabel.textContent = isEnglish ? 'Past Events of the Season' : 'Appuntamenti Conclusi della Stagione';
         }
       } else if (selectedFilter !== 'current' && pastVisible > 0) {
         divider.style.display = 'flex';
         if (dividerLabel) {
           dividerLabel.textContent = selectedFilter === 'all' 
-            ? (isEnglish ? '✦ Historical Archive (2020 – 2026) ✦' : '✦ Archivio Storico (2020 – 2026) ✦')
-            : (isEnglish ? `✦ Edition ${selectedFilter} Archive ✦` : `✦ Archivio Edizione ${selectedFilter} ✦`);
+            ? (isEnglish ? 'Historical Archive (2020 – 2026)' : 'Archivio Storico (2020 – 2026)')
+            : (isEnglish ? `Edition ${selectedFilter} Archive` : `Archivio Edizione ${selectedFilter}`);
         }
       } else {
         divider.style.display = 'none';

@@ -15,8 +15,8 @@ Il titolare del trattamento dei dati è la proprietà di Palazzo Usellini, con s
 
 ---
 
-### 2. Cookie e Tracciamento (Privacy by Design)
-Questo sito web è stato architettato come **sito statico** orientato alla massima tutela della riservatezza dei visitatori:
+### 2. Cookie e Tracciamento
+Questo sito web è progettato per tutelare la riservatezza dei visitatori:
 - **Nessun cookie di profilazione o marketing**: il sito **non** fa uso di cookie per tracciare il comportamento dell'utente o per profilazione commerciale.
 - **Nessun cookie di terze parti invasivo**: non sono presenti script di tracciamento di social network (es. Meta Pixel, TikTok pixel) o reti pubblicitarie.
 - **Asset locali**: i font tipografici, le icone e i fogli di stile risiedono sul nostro server, evitando qualsiasi trasmissione di indirizzi IP a server di terze parti (inclusi Google Fonts).
